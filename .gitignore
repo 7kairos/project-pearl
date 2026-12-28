@@ -14,6 +14,9 @@
 *.db
 *.db-*
 
+!/docs/phase-1-checklist.md
+!/docs/phase-2-evaluations.md
+
 # Credentials, tokens and local environment files.
 .env
 .env.*
