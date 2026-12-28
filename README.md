@@ -4,7 +4,7 @@ Pearl is a personal assistant for university coursework, scheduling, and interns
 
 [**Try the public showcase**](https://pearl-showcase.7kairos.workers.dev/) to watch short walkthroughs. The videos use fictional files and tracker rows, with scripted chat replies.
 
-![Pearl coursework view showing sample classes in a semester folder](showcase/media/coursework.jpg)
+[![Pearl’s landing page with animated prompts and a cursor-reactive wordmark](media/pearl-landing.gif)](media/pearl-landing.mp4)
 
 ## Features
 
