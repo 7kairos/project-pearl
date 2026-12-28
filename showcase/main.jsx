@@ -3,6 +3,7 @@ import "../ui/styles.css";
 import "./styles.css";
 import logo from "../ui/assets/pearl-logo.png";
 import { AmbientGlow, PointerCircle, Wordmark } from "../ui/motion.jsx";
+import { AboutPage } from "./about.jsx";
 import { useEffect, useRef, useState } from "react";
 import { createRoot } from "react-dom/client";
 
@@ -271,13 +272,7 @@ function App() {
             </div>
           </section>
         ) : page === "about" ? (
-          <section className="demo-page about" aria-labelledby="about-title">
-            <h1 id="about-title">about</h1>
-            <p className="demo-description">
-              pearl is a personal assistant for studying, planning, and internship applications. this showcase
-              lets you see how it works with sample data.
-            </p>
-          </section>
+          <AboutPage />
         ) : (
           <DemoPage name={page} />
         )}
