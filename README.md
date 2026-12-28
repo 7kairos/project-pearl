@@ -1,6 +1,6 @@
 # Pearl
 
-Pearl is a personal assistant for university coursework, scheduling, and internship applications. It keeps each class in its own workspace and gives career chats a shared set of files.
+Pearl is a personal assistant for university coursework, scheduling, and internship applications.
 
 [**Try the public showcase**](https://pearl-showcase.7kairos.workers.dev/) to watch short walkthroughs. The videos use fictional files and tracker rows, with scripted chat replies.
 
