@@ -1,0 +1,44 @@
+# Private, user-specific records; only the supplied README files are tracked.
+/private/
+/memory/*
+!/memory/README.md
+/courses/*
+!/courses/README.md
+/config/profile.local.md
+*.local.json
+*.local.jsonc
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+
+# Credentials, tokens and local environment files.
+.env
+.env.*
+!.env.example
+.dev.vars*
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+credentials.json
+token.json
+service-account*.json
+.codex/
+.aws/
+
+# Local tooling/build products.
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.wrangler/
+dist/
+build/
+.coverage
+.pytest_cache/
+.DS_Store
+Thumbs.db

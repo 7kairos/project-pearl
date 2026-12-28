@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "services": [
+    {
+      "id": "google_calendar",
+      "name": "Google Calendar",
+      "priority": 1,
+      "enabled": false,
+      "connection_status": "not_configured",
+      "initial_capabilities": ["read_events", "read_availability"],
+      "later_confirmed_capabilities": ["create_event", "update_event"]
+    },
+    {
+      "id": "gmail",
+      "name": "Gmail",
+      "priority": 1,
+      "enabled": false,
+      "connection_status": "not_configured",
+      "initial_capabilities": ["search_relevant_email", "read_relevant_email"],
+      "later_confirmed_capabilities": ["send_approved_message"]
+    },
+    {
+      "id": "google_drive",
+      "name": "Google Drive",
+      "priority": 2,
+      "enabled": false,
+      "connection_status": "not_configured",
+      "initial_capabilities": ["list_authorized_files", "read_selected_file"],
+      "later_confirmed_capabilities": ["write_authorized_file"]
+    },
+    {
+      "id": "google_sheets",
+      "name": "Google Sheets",
+      "priority": 2,
+      "enabled": false,
+      "connection_status": "not_configured",
+      "initial_capabilities": ["read_selected_tracker"],
+      "later_confirmed_capabilities": ["update_selected_tracker"]
+    },
+    {
+      "id": "university_lms",
+      "name": "University LMS / course portal",
+      "priority": 2,
+      "enabled": false,
+      "connection_status": "not_configured",
+      "initial_capabilities": ["read_authorized_course_materials", "read_assignments"],
+      "later_confirmed_capabilities": []
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "priority": 3,
+      "enabled": false,
+      "connection_status": "not_configured",
+      "initial_capabilities": ["read_authorized_repository", "read_issues"],
+      "later_confirmed_capabilities": ["propose_or_apply_requested_code_changes"]
+    },
+    {
+      "id": "handshake",
+      "name": "Handshake",
+      "priority": 3,
+      "enabled": false,
+      "connection_status": "not_configured",
+      "initial_capabilities": ["read_authorized_opportunity_information"],
+      "later_confirmed_capabilities": []
+    },
+    {
+      "id": "linkedin",
+      "name": "LinkedIn",
+      "priority": 3,
+      "enabled": false,
+      "connection_status": "not_configured",
+      "initial_capabilities": ["read_public_or_authorized_opportunity_information"],
+      "later_confirmed_capabilities": []
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "timezone": "America/Los_Angeles",
+  "scheduler_backend": "unconfigured",
+  "routines": [
+    {
+      "id": "daily_briefing",
+      "title": "Daily academic and career briefing",
+      "enabled": false,
+      "proposed_schedule": {
+        "days": ["MO", "TU", "WE", "TH", "FR", "SA", "SU"],
+        "local_time": "08:00"
+      },
+      "required_scope": ["user_approved_task_source", "calendar_if_connected"],
+      "output": "Private briefing of verified commitments, deadlines, conflicts and suggested priorities."
+    },
+    {
+      "id": "deadline_review",
+      "title": "Deadline monitoring",
+      "enabled": false,
+      "proposed_schedule": {
+        "days": ["MO", "TU", "WE", "TH", "FR", "SA", "SU"],
+        "local_time": "18:00"
+      },
+      "required_scope": ["user_approved_task_source"],
+      "output": "Private reminder of approaching or overdue verified commitments; no schedule changes."
+    },
+    {
+      "id": "weekly_planning",
+      "title": "Weekly planning review",
+      "enabled": false,
+      "proposed_schedule": {
+        "days": ["SU"],
+        "local_time": "18:00"
+      },
+      "required_scope": ["user_approved_task_source", "user_approved_application_tracker_if_available"],
+      "output": "Private next-week plan, priorities, study goals, and application review."
+    }
+  ]
+}

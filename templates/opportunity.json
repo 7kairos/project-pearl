@@ -1,0 +1,24 @@
+{
+  "id": null,
+  "employer": null,
+  "role": null,
+  "listing_url": null,
+  "listing_source": null,
+  "last_checked_at": null,
+  "published_deadline_at": null,
+  "published_deadline_date": null,
+  "deadline_timezone": null,
+  "personal_target_date": null,
+  "location": null,
+  "work_arrangement": null,
+  "eligibility": {
+    "verified_requirements": [],
+    "unknown_requirements": []
+  },
+  "recommended_resume_reference": null,
+  "fit_notes": [],
+  "status": "discovered",
+  "applied_at": null,
+  "next_action": null,
+  "notes": null
+}

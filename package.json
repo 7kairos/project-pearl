@@ -1,0 +1,29 @@
+{
+  "name": "project-pearl",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "npm run build && node scripts/preview.js",
+    "local": "npm run build && node scripts/preview.js --chatgpt",
+    "build": "vite build",
+    "build:showcase": "vite build --config showcase/vite.config.js",
+    "test": "node --test tests/*.test.js",
+    "check:worker": "wrangler deploy --dry-run"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "@js-temporal/polyfill": "^0.5.1",
+    "jose": "^6.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "unpdf": "^3.1.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6",
+    "wrangler": "^4.50.0"
+  }
+}

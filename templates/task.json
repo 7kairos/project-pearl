@@ -1,0 +1,17 @@
+{
+  "id": null,
+  "title": null,
+  "kind": "assignment",
+  "related_record_id": null,
+  "status": "not_started",
+  "due_at": null,
+  "due_date": null,
+  "timezone": null,
+  "planned_start_at": null,
+  "estimated_minutes": null,
+  "priority": "unassigned",
+  "dependencies": [],
+  "source_reference": null,
+  "last_verified_at": null,
+  "notes": null
+}

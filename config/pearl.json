@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "name": "Pearl",
+  "platform": "hybrid",
+  "autonomy": "proactive",
+  "communication_style": "adaptive",
+  "timezone": "America/Los_Angeles",
+  "timezone_status": "default_pending_user_confirmation",
+  "modules": [
+    "studying",
+    "coursework",
+    "scheduling",
+    "career"
+  ],
+  "runtimes": {
+    "chatgpt_project": "manual_setup_per_project",
+    "standalone_app": "local_preview_cloudflare_ready"
+  },
+  "memory": {
+    "backend": "standalone_d1_with_local_sqlite_preview",
+    "sync_across_runtimes": false,
+    "private_records_in_git": false
+  },
+  "permissions": {
+    "external_writes": "bounded_request_or_explicit_confirmation",
+    "consequential_actions": "exact_action_approval",
+    "scheduled_tasks": "explicit_activation",
+    "coursework_submission": "prohibited"
+  },
+  "integrations_registry": "integrations/registry.json",
+  "automations_registry": "automations/routines.json",
+  "phase": 5
+}
